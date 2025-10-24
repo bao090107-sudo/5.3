@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <title>5.3</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+        /* CSS Tùy Chỉnh */
+        body { 
+            background-color: #f8f9fa; 
+        }
+        .header-logo { 
+            background-color:#007bff; 
+            color: white; 
+            padding: 10px 0; 
+            text-align: center;
+        }
+        .main-nav { 
+            background-color: #e9ecef; 
+            padding: 0.5rem 0; 
+        }
+        .main-nav a {
+            font-weight: bold; 
+        }
+        .main-nav a:hover{
+            background-color: aqua;
+        }
+        .product-image-large { 
+            max-width: 100%; height: auto; 
+            border-radius: 8px; 
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1); 
+        }
+        .price-display { 
+            font-size: 2.5rem; 
+            color: #dc3545; 
+            font-weight: bold; 
+            margin-bottom: 20px; 
+        }
+        .product-box { 
+            background-color: white; 
+            padding: 25px; 
+            border-radius: 8px; 
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.05); 
+        }
+        .sidebar { 
+            background-color: white; 
+            padding: 15px; 
+            border-radius: 5px; 
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.05); 
+        }
+        .sidebar a{
+            text-decoration: none;
+            color: #333;
+        }
+        .sidebar a:hover{
+            color: #007bff;
+        }
+        .user-box { 
+            background-color: #ffc107; 
+            padding: 10px; 
+            border-radius: 5px; 
+            margin-bottom: 15px; 
+            text-align: center; 
+        }
+        .sidebar-heading { 
+            color: #007bff; 
+            border-bottom: 2px solid #007bff; 
+            padding-bottom: 5px; 
+            margin-bottom: 15px; 
+            font-size: 1.25rem; 
+            font-weight: bold; 
+        }
+        .detail-table th { 
+            width: 40%; 
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-logo">
+        <div class="container">
+            <h1>FIT-HCMUS Shop</h1>
+            <p class="lead mb-0">Bring knowledge to everyone</p>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav">
+                <li class="nav-item"><a class="nav-link text-dark" href="5.3.html">Trang chủ</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="#">Giới thiệu</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="#">Sản phẩm</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="#">Liên hệ</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="#">Hỗ trợ</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="#">Tìm kiếm</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div class="row">
+            
+            <div class="col-md-9">
+                <div class="product-box">
+                    <h2 class="mb-4">iPhone 14 Pro Max - 256GB</h2>
+                    
+                    <div class="row">
+                        <div class="col-md-5">
+                            <img src="data:image/jpeg;base64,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" alt="iPhone 14 Pro Max" class="product-image-large">
+                        </div>
+                        
+                        <div class="col-md-7">
+                            <h3 class="price-display">29,999,000 đ</h3>
+                            
+                            <div class="d-flex align-items-center mb-3">
+                                <span class="me-2">Số lượng:</span>
+                                <input type="number" class="form-control" value="1" min="1" style="width: 70px;">
+                            </div>
+
+                            <button class="btn btn-danger btn-lg me-2">
+                                <i class="fas fa-shopping-cart"></i> Thêm vào giỏ
+                            </button>
+                            <button class="btn btn-warning btn-lg">
+                                Mua ngay
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <hr class="my-4">
+
+                    <div class="row">
+                        <div class="col-12">
+                            <h4>Thông số kỹ thuật</h4>
+                            <table class="table table-bordered detail-table">
+                                <tbody>
+                                    <tr>
+                                        <th>Màn hình</th>
+                                        <td>6.7 inches, 2796 x 1290 pixel</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Hệ điều hành</th>
+                                        <td>iOS 16</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Công nghệ màn hình</th>
+                                        <td>Super Retina XDR OLED, 120Hz</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Camera sau</th>
+                                        <td>Chính 48MP, Phụ 12MP, 12MP</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Camera trước</th>
+                                        <td>12MP</td>
+                                    </tr>
+                                    <tr>
+                                        <th>CPU</th>
+                                        <td>Apple A16 Bionic 6 nhân</td>
+                                    </tr>
+                                    <tr>
+                                        <th>RAM/ROM</th>
+                                        <td>6 GB / 256 GB</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            
+                            <h4 class="mt-4">Chi tiết sản phẩm</h4>
+                            <ul class="list-unstyled">
+                                <li>RAM 6 GB, ROM 256 GB</li>
+                                <li>Hệ thống 3 camera sau 48MP, Zoom quang 2x, 0.5x.</li>
+                                <li>Màn hình 120Hz, Always On Display, HDR, True tone.</li>
+                                <li>Pin 4323 mAh</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="sidebar user-box">
+                    <h5 class="sidebar-heading text-dark border-bottom-0 mb-2">Giỏ Hàng</h5>
+                    <p class="mb-1">0 Sản phẩm</p>
+                    <p class="mb-1">Tổng tiền: <span>0 đ</span></p>
+                    <button class="btn btn-sm btn-primary mt-2">Đăng nhập</button>
+                    <button class="btn btn-sm btn-outline-dark mt-2">Đăng ký</button>
+                </div>
+                
+                <div class="sidebar mb-3">
+                    <h5 class="sidebar-heading">Tìm Kiếm</h5>
+                    <div class="search-box">
+                        <input type="text" class="form-control" placeholder="Keywords">
+                    </div>
+                </div>
+
+                <div class="sidebar">
+                    <h5 class="sidebar-heading">Chủng Loại</h5>
+                    <ul class="list-unstyled sidebar-list">
+                         <li><a href="#">Laptop</a></li>
+                        <li><a href="#">Điện thoại</a></li>
+                        <li><a href="#">Tablet</a></li>
+                        <li><a href="#">Đồ gia dụng</a></li>
+                        <li><a href="#">Tai nghe</a></li>
+                        <li><a href="#">Tủ lạnh</a></li>
+                        <li><a href="#">Điều hòa</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 mt-4">
+        <p class="mb-0">FIT-HCMUS © 2025.</p>
+    </footer>
+</body>
+</html>
